@@ -1,1 +1,2 @@
 Hello Git
+Git round two: status, add, commit, push, pull request, merge, and pull.
